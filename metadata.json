@@ -1,0 +1,6 @@
+{
+  "name": "ระบบดาวน์โหลดเอกสารวิชาการ (Academic Document Center)",
+  "description": "ศูนย์กลางจัดเก็บ เผยแพร่ ค้นหา และดาวน์โหลดเอกสารวิชาการสำหรับกลุ่มบริหารงานวิชาการ โรงเรียนราชประชานุเคราะห์ 51 จังหวัดบุรีรัมย์ พร้อมซอร์สโค้ด Google Apps Script ฉบับสมบูรณ์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
